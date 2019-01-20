@@ -27,17 +27,17 @@ The APIs are also protected by authorization roles. The following roles are defi
 
 The following WebAPIs are available
 
-* Product Catalog
-* Product Information
-* Contents
-* Warranties & Contracts
-* Support Details
-* Part Details
-* Accessory Details
-* Providers
-* Contacts
-* Cases
-* Profile Data
+* [Product Catalog](Catalog)
+* [Product Information](Product)
+* [Contents](Content)
+* [Warranties & Contracts](Warranty)
+* [Support Details](Support)
+* [Part Details](Part)
+* [Accessory Details](Accessory)
+* [Providers](Provider)
+* [Contacts](Contacts)
+* [Cases](Case)
+* [Profile Data](Profile)
 
 ## Notes
 
