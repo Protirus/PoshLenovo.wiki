@@ -1,37 +1,42 @@
 http://supportapi.lenovo.com/Documentation/Contact.html
 
-Contacts
+# Contacts
 
-Support Contacts
+## Support Contacts
 
-Usage
+### Usage
 
-URL
+#### URL
 
-/Version/SupportContacts
-Roles
+_/Version/SupportContacts_
 
-WebAPI.REPAIR_STATUS
-Information
+#### Roles
+
+* WebAPI.REPAIR_STATUS
+
+### Information
 
 This API will return the Support Contacts Object
+
 Fields returned are
 
-Name
-Street
-City
-State
-Phone
-Fax
-Email
-Workinghours
-Coordinates
-Latitude
-Longitude
-Brands
-Variants
+* Name
+* Street
+* City
+* State
+* Phone
+* Fax
+* Email
+* Workinghours
+* Coordinates
+  * Latitude
+  * Longitude
+* Brands
 
-Optional parameters to filter results
+### Variants
 
-Usage: ?product=ProductID&country=CountryCode&serial=SerialNumber&coordinates=Coordinates
+#### Optional parameters to filter results
+
+**Usage: ?product=ProductID&country=CountryCode&serial=SerialNumber&coordinates=Coordinates**
+
 Same as the parent
