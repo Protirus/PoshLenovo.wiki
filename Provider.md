@@ -1,37 +1,41 @@
 http://supportapi.lenovo.com/Documentation/Provider.html
 
-Provider
+# Provider
 
-Service Providers
+## Service Providers
 
-Usage
+### Usage
 
-URL
+#### URL
 
-/Version/ServiceProviders
-Roles
+*/Version/ServiceProviders*
 
-WebAPI.REPAIR_STATUS
-Information
+#### Roles
+
+* WebAPI.REPAIR_STATUS
+
+### Information
 
 This API will return the Service Provider Object
 Fields returned are
 
-Name
-Street
-City
-State
-Phone
-Fax
-Email
-Workinghours
-Coordinates
-Latitude
-Longitude
-Brands
-Variants
+* Name
+* Street
+* City
+* State
+* Phone
+* Fax
+* Email
+* Workinghours
+* Coordinates
+  * Latitude
+  * Longitude
+* Brands
 
-Optional parameters to filter results
+### Variants
 
-Usage: ?product=ProductID&country=CountryCode&serial=SerialNumber&coordinates=Coordinates
+#### Optional parameters to filter results
+
+**Usage: ?product=ProductID&country=CountryCode&serial=SerialNumber&coordinates=Coordinates**
+
 Same as the parent
